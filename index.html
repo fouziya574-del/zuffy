@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎂 Birthday Surprise — My Boy 💙</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Caveat:wght@500;700&family=Quicksand:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button type="button" id="musicBtn">🎵 Music: Off</button>
+<<audio id="bgMusic" loop prelSoad="auto">
+  <source src=music.mp3 type="audio/mpeg">
+</audio>
+<div class="scrapbook">
+
+  <!-- PAGE 1: SECRET CODE -->
+  <div class="page active" id="page1">
+    <div class="ornament" style="top:-26px;right:70px;"></div>
+    <div class="ornament" style="top:18px;left:45%;width:54px;height:54px;"></div>
+    <div class="p1-layout">
+      <div class="boy-panel">
+        <span class="boy-star">⭐</span>
+        <span class="boy-tag">MY BOY</span>
+        <img alt="My Boy" src=himenterance.jpeg>
+        <span class="boy-camera">📷</span>
+      </div>
+      <div class="boy-right">
+        <div class="cut-hb">
+          <span class="white">H</span><span class="blue" style="--rot:-4deg;">A</span><span class="white">P</span><span class="blue" style="--rot:3deg;">P</span><span class="orange" style="--rot:-2deg;">Y</span>
+        </div>
+        <div class="cut-hb">
+          <span class="blue">B</span><span class="white" style="--rot:-3deg;">I</span><span class="red" style="--rot:2deg;">R</span><span class="white">T</span><span class="blue" style="--rot:4deg;">H</span><span class="orange">D</span><span class="white" style="--rot:-2deg;">A</span><span class="blue">Y</span>
+        </div>
+        <p class="caveat" style="font-size:1.25rem;color:#1b365d;margin:.4rem 0;">My Love • Meri Jaan • Kisses 💋</p>
+        <div class="lock-box" id="lockBox">
+          <input type="password" inputmode="numeric" maxlength="6" class="code-input" id="codeInput" placeholder="****" autocomplete="off">
+          <button type="button" class="btn" id="unlockBtn">🔓 Unlock Surprise</button>
+          <div class="error-text" id="errorText"></div>
+          <div class="caveat" style="font-size:1rem;color:#5f7ca8;">Hint: Our special number 💙</div>
+        </div>
+        <div class="cat-cutout">🐱</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: BLOW CANDLES -->
+  <div class="page" id="page2">
+    <h1>It's your Birthday, Meri Jaan!!</h1>
+    <p class="caveat" style="text-align:center;font-size:1.3rem;color:#4d6b94;">Tap each 🔥 flame (or tap the cake) to blow them out</p>
+    <div class="cake-wrap">
+      <div class="flames-row">
+        <button type="button" class="flame-btn">🔥</button>
+        <button type="button" class="flame-btn">🔥</button>
+        <button type="button" class="flame-btn">🔥</button>
+        <button type="button" class="flame-btn">🔥</button>
+      </div>
+      <svg class="cake-svg" id="cakeSvg" viewBox="0 0 360 280" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="180" cy="255" rx="150" ry="18" fill="#d9eaff" stroke="#1b365d" stroke-width="3"/>
+        <rect x="65" y="185" width="230" height="62" rx="12" fill="#f7e3c4" stroke="#1b365d" stroke-width="4"/>
+        <rect x="95" y="122" width="170" height="66" rx="12" fill="#fff6e6" stroke="#1b365d" stroke-width="4"/>
+        <path d="M95 138 Q112 162 128 138 Q145 165 162 138 Q180 165 198 138 Q215 165 232 138 Q248 162 265 138 L265 122 L95 122 Z" fill="#9bc2f5" stroke="#1b365d" stroke-width="3"/>
+        <rect x="115" y="88" width="10" height="38" rx="4" fill="#f28fb0" stroke="#1b365d" stroke-width="2"/>
+        <rect x="152" y="80" width="10" height="46" rx="4" fill="#7fd1c1" stroke="#1b365d" stroke-width="2"/>
+        <rect x="196" y="80" width="10" height="46" rx="4" fill="#f5c542" stroke="#1b365d" stroke-width="2"/>
+        <rect x="234" y="88" width="10" height="38" rx="4" fill="#9bc2f5" stroke="#1b365d" stroke-width="2"/>
+      </svg>
+      <button type="button" class="btn btn-soft" id="blowAllBtn">💨 Blow All Candles</button>
+      <div class="msg-box" id="cakeMessage">🎉 Yay! Happy Birthday, My Love! 💋 May every wish come true! 🎉</div>
+      <button type="button" class="btn" id="toPage3" style="display:none;">Next Surprise →</button>
+    </div>
+  </div>
+
+  <!-- PAGE 3: YES / NO -->
+  <div class="page" id="page3">
+    <h1>Accept your gifts, Meri Jaan?</h1>
+    <div class="kitten-center">
+      <svg class="kitten-svg" viewBox="0 0 320 300">
+        <ellipse cx="150" cy="220" rx="58" ry="52" fill="#f5a25d" stroke="#1b365d" stroke-width="4"/>
+        <ellipse cx="150" cy="232" rx="34" ry="30" fill="#ffe6cc"/>
+        <circle cx="150" cy="145" r="56" fill="#f5a25d" stroke="#1b365d" stroke-width="4"/>
+        <polygon points="104,112 86,62 132,96" fill="#f5a25d" stroke="#1b365d" stroke-width="4"/>
+        <polygon points="196,112 214,62 168,96" fill="#f5a25d" stroke="#1b365d" stroke-width="4"/>
+        <polygon points="150,42 118,92 182,92" fill="#9bc2f5" stroke="#1b365d" stroke-width="3"/>
+        <circle cx="128" cy="142" r="11" fill="#fff" stroke="#1b365d" stroke-width="2.5"/>
+        <circle cx="172" cy="142" r="11" fill="#fff" stroke="#1b365d" stroke-width="2.5"/>
+        <circle cx="130" cy="142" r="6" fill="#1b365d"/>
+        <circle cx="174" cy="142" r="6" fill="#1b365d"/>
+        <rect x="58" y="205" width="62" height="52" rx="6" fill="#9bc2f5" stroke="#1b365d" stroke-width="3.5"/>
+      </svg>
+      <div class="cloud-row">
+        <button type="button" class="cloud-btn" id="yesBtn">YES 💙</button>
+        <button type="button" class="cloud-btn" id="noBtn">NO 🙈</button>
+      </div>
+      <div class="no-msg" id="noMessage">🥺 Aww, don't say no, Meri Jaan! Pick YES, pretty please? 💋</div>
+    </div>
+  </div>
+
+  <!-- PAGE 4: CHOOSE YOUR GIFT -->
+  <div class="page" id="page4">
+    <h1>Yay! Choose your gift, My Love</h1>
+    <div class="gifts-row">
+      <div class="gift-item" data-gift="1" id="gift1">
+        <svg viewBox="0 0 160 160"><rect x="22" y="62" width="116" height="72" rx="10" fill="#b3d4ff" stroke="#1b365d" stroke-width="4"/><polygon points="22,62 80,108 138,62" fill="#d9eaff" stroke="#1b365d" stroke-width="4"/><rect x="58" y="38" width="44" height="48" rx="4" fill="#fffdf5" stroke="#1b365d" stroke-width="3"/></svg>
+        <h3>Romantic Letter 💌</h3><span class="ribbon-label">Gift 1</span>
+      </div>
+      <div class="gift-item" data-gift="2" id="gift2">
+        <svg viewBox="0 0 160 160"><circle cx="56" cy="54" r="16" fill="#b3d4ff" stroke="#1b365d" stroke-width="3"/><circle cx="80" cy="38" r="17" fill="#fff" stroke="#1b365d" stroke-width="3"/><circle cx="104" cy="54" r="16" fill="#9bc2f5" stroke="#1b365d" stroke-width="3"/><polygon points="62,74 98,74 108,132 52,132" fill="#d9eaff" stroke="#1b365d" stroke-width="4"/></svg>
+        <h3>Flower Bouquet 🌻</h3><span class="ribbon-label">Gift 2</span>
+      </div>
+      <div class="gift-item" data-gift="3" id="gift3">
+        <svg viewBox="0 0 160 160"><rect x="34" y="64" width="92" height="76" rx="8" fill="#9bc2f5" stroke="#1b365d" stroke-width="4"/><rect x="28" y="50" width="104" height="22" rx="6" fill="#b3d4ff" stroke="#1b365d" stroke-width="4"/><rect x="74" y="50" width="12" height="90" fill="#fff"/><path d="M80 50 Q52 24 68 48 Q80 58 80 50 Q108 24 92 48 Q80 58 80 50" fill="#ffd6e6" stroke="#1b365d" stroke-width="3"/></svg>
+        <h3>Birthday Present 🎁</h3><span class="ribbon-label">Gift 3</span>
+      </div>
+    </div>
+    <p class="caveat" style="text-align:center;font-size:1.15rem;color:#4d6b94;">Open all 3 gifts one by one 💙</p>
+  </div>
+
+  <!-- GIFT 1: LETTER -->
+  <div class="page" id="pageLetter">
+    <h2>A Romantic Letter for You 💌</h2>
+    <div class="typewriter-wrap">
+      <div class="typewriter-text" id="tw1"></div>
+      <div class="letter-photo">
+        <img alt="My Love" src=photo1.jpeg>
+        <div class="cap">My Love, Meri Jaan 💋</div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <button type="button" class="btn" id="letterBack">← Back to Gifts</button>
+    </div>
+  </div>
+
+  <!-- GIFT 2: SUNFLOWER KITTY -->
+  <div class="page" id="pageFlowers">
+    <div class="sparkle-bg" id="sparkleBg"></div>
+    <h1 style="position:relative;z-index:3;">This is for you, my favourite ♡</h1>
+    <div class="sunflower-kitty-stage">
+      <div class="sunflower-kitty-frame">
+        <img alt="Kitty holding sunflower bouquet" src=kitty.jpg
+             onerror="this.onerror=null; this.outerHTML='<div class=\'kitty-fallback-note\'>Save your kitty photo as <b>kitty.jpg</b> in this folder 🐱🌻</div>';">
+      </div>
+      <div class="typewriter-wrap" style="margin:.4rem auto; position:relative; z-index:5;">
+        <div class="typewriter-text" id="tw2"></div>
+      </div>
+    </div>
+    <div class="nav-row" style="position:relative;z-index:5;">
+      <button type="button" class="btn" id="flowersBack">← Back to Gifts</button>
+    </div>
+  </div>
+
+  <!-- GIFT 3: PRESENT -->
+  <div class="page" id="pagePresent">
+    <h1>Open Your Birthday Present 🎁</h1>
+    <div class="present-box-stage">
+      <div class="big-present-icon" id="giftBig">🎁</div>
+      <p class="caveat" id="presentHint" style="font-size:1.35rem;color:#4d6b94;">Tap the gift box to open your birthday surprise! 💙</p>
+      <div class="surprise-reveal" id="surpriseReveal">
+        <div style="text-align:center;font-size:2.3rem;margin:.4rem 0;">🎉💖🎂✨</div>
+        <div class="typewriter-wrap" style="margin:.4rem auto;">
+          <div class="typewriter-text" id="twPresent" style="min-height:110px;"></div>
+        </div>
+        <div class="nav-row">
+          <button type="button" class="btn" id="presentNext">See Your Photo Frame 📸 →</button>
+        </div>
+      </div>
+      <div class="nav-row" id="presentBackRow">
+        <button type="button" class="btn btn-soft" id="presentBack">← Back to Gifts</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PHOTO FRAME -->
+  <div class="page" id="pageFrame">
+    <h2>A Photo Frame Made for You 💙</h2>
+    <div class="mem-ref">
+      <div class="note-paper">
+        <div class="typewriter-text" id="tw3" style="font-size:1.45rem;min-height:170px;"></div>
+      </div>
+      <div class="striped-photos">
+        <div class="blue-strip-frame" style="--rot:4deg;">
+          <img alt="Memory 1" src=photo2.jpeg>
+        </div>
+        <div class="blue-strip-frame" style="--rot:-5deg;">
+          <img alt="Memory 2" src=us.jpg.jpeg>
+        </div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <button type="button" class="btn" id="frameToLove">Our 9-Photo Love Story (5 Years) 💙 →</button>
+      <button type="button" class="btn btn-soft" id="frameBack">← Back to Gifts</button>
+    </div>
+  </div>
+
+  <!-- 9-PHOTO LOVE STORY -->
+  <div class="page" id="lovePage">
+    <h1>Our Love Story — 5 Years Together</h1>
+    <p class="caveat" style="text-align:center;font-size:1.25rem;color:#a82c53;">Every photo is a kiss, every flower is my love for you 💋</p>
+    <div class="love-frame">
+      <div class="love-collage">
+        <div class="love-photo" style="--r:-3deg"><img alt="Love 1" src=him4.jpeg></div>
+        <div class="love-photo" style="--r:2deg;"><img alt="Love 2" src=him2.jpeg></div>
+        <div class="love-photo" style="--r:-2deg"><img alt="Love 3" src=him1.jpeg></div>
+        <div class="love-photo" style="--r:3deg;"><img alt="Love 4" src=him6.jpeg></div>
+        <div class="love-photo" style="--r:-1deg"><img alt="Love 5" src=both2.jpeg></div>
+        <div class="love-photo" style="--r:3deg;"><img alt="Love 6" src=mine.jpeg></div>
+        <div class="love-photo" style="--r:-2deg"><img alt="Love 7" src=photo.jpeg></div>
+        <div class="love-photo" style="--r:2deg;"><img alt="Love 8" src=both3.jpeg></div>
+        <div class="love-photo" style="--r:-3deg"><img alt="Love 9" src=him5.jpeg></div>
+      </div>
+      <div class="love-flowers-row">🌸 🌹 🌺 🌷 🌸 🌹 🌺 🌷 🌸</div>
+      <div class="five-year-quote">
+        <div class="q-title">"5 years, 1,825 days, and countless memories — and I would still choose you in every single lifetime. 💙💋"</div>
+        <div class="q-sub">Happy Birthday to my forever person, Meri Jaan 🌻✨</div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <button type="button" class="btn" id="loveToDiary">Open Final Scrapbook Diary 💌 →</button>
+    </div>
+  </div>
+
+  <!-- FINAL SCRAPBOOK DIARY — ONLY THIS SLIDE -->
+  <div class="page" id="pageDiary">
+    <h1 style="position:relative;z-index:3;">Our Birthday Scrapbook Diary 💙</h1>
+    <p class="caveat" style="text-align:center;font-size:1.3rem;color:#4d6b94;">
+      Every memory, every smile, every kiss — forever in this diary 💋
+    </p>
+
+    <div class="binder-wrap">
+      <div class="metal-clip left"></div>
+      <div class="metal-clip right"></div>
+
+      <div class="diary-spread">
+        <!-- LEFT PAGE -->
+        <div class="diary-left-page">
+          <div class="ref-torn-photo">
+            <img alt="Memory" src=photo3.jpeg>
+          </div>
+          <div class="ref-quote-top">
+            "The world is a brighter place because you're in it. 💙"
+          </div>
+
+          <div class="ref-oval-wrap">
+            <div class="ref-oval-photo">
+              <img alt="Oval" src=photo4.jpeg>
+            </div>
+            <div class="ref-badge-boy">Birthday Boy</div>
+            <div class="ref-happy-cut">
+              <span style="--r:-4deg;">HAPPY</span>
+              <span style="--r:4deg; background:#2c5aa0;">BIRTHDAY</span>
+            </div>
+          </div>
+
+          <div class="ref-ribbon-note">
+            "You have a way of making ordinary moments feel extraordinary, Meri Jaan."
+          </div>
+
+          <div class="diary-photo-strip">
+            <img style="--r:-3deg" alt="Diary Photo 1" src=photo7.jpeg>
+            <img style="--r:3deg" alt="Diary Photo 2" src=photo6.jpeg>
+            <img style="--r:-2deg" alt="Diary Photo 3" src=photo5.jpeg>
+          </div>
+
+          <div class="ref-teddy-bottom">🧸💙</div>
+        </div>
+
+        <!-- RIGHT PAGE -->
+        <div class="diary-right-page">
+          <div class="ref-ornament" style="top:12px; left:26px; width:42px; height:42px;"></div>
+          <div class="ref-ornament" style="top:18px; left:74px; width:34px; height:34px;"></div>
+          <span class="ref-butterfly" style="top:58px; right:34px;">🦋</span>
+          <span class="ref-butterfly" style="top:120px; right:18px;">🦋</span>
+
+          <div class="ref-letter">
+            <p>To My Dearest Love,</p>
+            <p>Happy Birthday! Today is all about celebrating the incredible person you are. From the moment you came into my life, everything has been brighter, warmer, and more beautiful.</p>
+            <p style="margin-top:.5rem;">Thank you for these 5 beautiful years of patience, laughter, hugs, and the way you always know how to make me smile. You are my best friend, my partner, and my greatest blessing.</p>
+            <p style="margin-top:.5rem;">I love you more than words can say. Here's to us, and to many more birthdays to come, Meri Jaan! 💋</p>
+            <p style="margin-top:.5rem; text-align:right;">— Forever yours, Me 💙</p>
+          </div>
+
+          <div class="ref-cat-right">🐱🎉</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-row">
+      <button type="button" class="btn btn-pink" id="restartBtn">↺ Open Again</button>
+      <button type="button" class="btn btn-soft" id="diaryBackToGifts">← Back to Gifts</button>
+    </div>
+  </div>
+
+</div><!-- /.scrapbook -->
+
+<script src="script.js"></script>
+</body>
+</html>
